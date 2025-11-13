@@ -24,7 +24,7 @@ Pastikan Anda telah menginstall:
 
 1. **Clone atau download project ini**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/petelpop/check_linearity_app
    cd check_linearity_app
    ```
 
@@ -209,8 +209,7 @@ Aplikasi menggunakan toleransi `1e-9` karena operasi floating-point dapat mengha
 - Hanya menguji dengan satu set vektor sampel
 
 ---
-*Proyek Ini Dibuat Untuk Memenuhi Tugas Mata Kuliah Aljabar Linear
-Dosen Pengampu*
+*Proyek Ini Dibuat Untuk Memenuhi Tugas Mata Kuliah Aljabar Linear*
 
 **- M. Naufal Syuja Kurniawan ( 24060125140233 )**
 **- Keysha Amanda Maharani ( 24060125140076 )**
